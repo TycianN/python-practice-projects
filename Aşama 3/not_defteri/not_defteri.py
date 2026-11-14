@@ -90,40 +90,44 @@ class Not_Defteri():  # bütün not işlerini tek bir sınıfın içine topladı
                 return self.not_oku()
 
     def not_sil(self): #4 # istediği notu silebilecek
-        KLASOR = "notlar"
+        KLASOR = "notlar"  # notların durduğu klasör
+        # strip() ile baştaki/sondaki boşlukları atıyoruz, yanlışlıkla boşluk basılırsa not bulunamaz olmasın
         ad = input("Silinecek not(çıkmak için q): ").strip()
+        # q yazdıysa hiçbir şey silmeden ana menüye dönüyoruz
         if ad == "q":
-            yol = os.path.join(KLASOR, ad + ".txt")
             print("Ana Menüye Dönülüyor.")
             time.sleep(1.5)
             self.temizle()
-            return
-            # !!! DİKKAT: yukarıdaki return'den sonraki her şey bu "if ad == q" bloğunun içinde kalmış
-            # !!! yani return'e takılıp hiç çalışmıyor, bu yüzden not silme şu an işe yaramıyor
-            # !!! (aşağıdaki kısım "q değilse" bloğunun içinde olmalıydı, girintiyi düzeltince çalışır)
-            # not dosyası yoksa uyar ve tekrar sor
-            if not os.path.exists(yol):
-                time.sleep(1.5)
-                print("Böyle bir not yok.")
-                time.sleep(1.5)
-                self.temizle()
-                return self.not_sil()  # tekrar dene
-            else:
-                time.sleep(1.5)
-                # yanlışlıkla silinmesin diye önce onay soruyoruz, e = evet, h = hayır
-                # lower() ile büyük "E" yazılsa da kabul ediyor
-                onay = input(f"'{ad}' silinsin mi? (e/h): ").strip().lower()
-                if onay == "e":
-                    os.remove(yol)  # dosyayı kalıcı olarak siler, çöp kutusu falan yok, geri dönüşü yok
-                    time.sleep(1.5)
-                    print("Not silindi.")
-                    time.sleep(1.5)
-                else:
-                    time.sleep(1.5)
-                    print("Silme iptal edildi.")
+            return  # fonksiyondan çık, aşağıdaki silme kısmına hiç inme
+
+        # q değilse buraya geliyoruz, silinecek dosyanın yolunu burada hazırlıyoruz
+        # (eskiden bu satır q bloğunun içindeydi, o yüzden silme çalışmıyordu)
+        yol = os.path.join(KLASOR, ad + ".txt")
+        # not dosyası yoksa uyar ve tekrar sor
+        if not os.path.exists(yol):
             time.sleep(1.5)
-            input("Ana Menüye Dönmek İçin ENTER Tuşuna Basınız.")
+            print("Böyle bir not yok.")
+            time.sleep(1.5)
             self.temizle()
+            return self.not_sil()  # kendini tekrar çağırıp yeniden soruyor (recursion)
+        else:
+            time.sleep(1.5)
+            # yanlışlıkla silinmesin diye önce onay soruyoruz, e = evet, h = hayır
+            # lower() ile büyük "E" yazılsa da kabul ediyor
+            onay = input(f"'{ad}' silinsin mi? (e/h): ").strip().lower()
+            if onay == "e":
+                os.remove(yol)  # dosyayı kalıcı olarak siler, çöp kutusu falan yok, geri dönüşü yok
+                time.sleep(1.5)
+                print("Not silindi.")
+                time.sleep(1.5)
+            else:
+                # e dışında ne yazılırsa yazılsın silmiyoruz, güvenli taraftan gidiyoruz
+                time.sleep(1.5)
+                print("Silme iptal edildi.")
+        time.sleep(1.5)
+        # sonuç ekranda hemen kaybolmasın diye ENTER'a basana kadar bekle
+        input("Ana Menüye Dönmek İçin ENTER Tuşuna Basınız.")
+        self.temizle()
 
     def ana_menu(self):
         # program kapanana kadar menüyü sürekli göstermek için sonsuz döngü
