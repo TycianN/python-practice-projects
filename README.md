@@ -42,7 +42,7 @@ Python eğitimini bitirdikten sonra konuları pekiştirmek için yaptığım 16 
 
 - [Banka Hesabı Simülasyonu](A%C5%9Fama%204/banka_hesabi)
 - [Kütüphane Yönetim Sistemi](A%C5%9Fama%204/kutuphane_yonetim)
-- [Hayvanat Bahçesi / Karakter Savaş Oyunu](A%C5%9Fama%204/hayvanat_bahcesi)
+- [Hayvanat Bahçesi](A%C5%9Fama%204/hayvanat_bahcesi)
 
 **Aşama 5: İleri seviye**
 
@@ -84,7 +84,7 @@ Her proje klasörüne girip `python proje_adi.py` komutunu çalıştırman yeter
 
 - [Bank Account Simulation](A%C5%9Fama%204/banka_hesabi)
 - [Library Management System](A%C5%9Fama%204/kutuphane_yonetim)
-- [Zoo / Character Battle Game](A%C5%9Fama%204/hayvanat_bahcesi)
+- [Zoo](A%C5%9Fama%204/hayvanat_bahcesi)
 
 **Stage 5: Advanced**
 
