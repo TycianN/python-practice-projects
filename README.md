@@ -1,9 +1,12 @@
 # Python Practice Projects / Python Pekiştirme Projeleri
-✔ Aşama 1 / Stage 1 |
-✔ Aşama 2 / Stage 2 |
-✔ Aşama 3 / Stage 3 |
-🕖 Aşama 4 / Stage 4 |
-❌ Aşama 5 / Stage 5 
+✔(4/4) Aşama 1 / Stage 1 |
+  |         🕖(1/3) Aşama 4 / Stage 4 
+  
+✔(5/5) Aşama 2 / Stage 2 |
+  |         ❌(0/2) Aşama 5 / Stage 5  
+  
+✔(2/2) Aşama 3 / Stage 3 |
+  |         ✔(1/1) Final Proje / Final Project
 
 🇹🇷 [Türkçe](#türkçe) | 🇬🇧 [English](#english)
 
