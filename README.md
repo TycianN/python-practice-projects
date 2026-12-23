@@ -6,7 +6,7 @@
   |         ✔(1/1) Final Proje / Final Project  
   
 ✔(2/2) Aşama 3 / Stage 3 |
-  |         ✔(1/1) Final Proje / Final Project
+  |         
 
 🇹🇷 [Türkçe](#türkçe) | 🇬🇧 [English](#english)
 
