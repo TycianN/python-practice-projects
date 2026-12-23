@@ -3,7 +3,7 @@
   |         ✔(3/3) Aşama 4 / Stage 4 
   
 ✔(5/5) Aşama 2 / Stage 2 |
-  |           
+  |         ✔(1/1) Final Proje / Final Project  
   
 ✔(2/2) Aşama 3 / Stage 3 |
   |         ✔(1/1) Final Proje / Final Project
